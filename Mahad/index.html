@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <h1>Calculator</h1>
+    <section id="Sadd">
+    <button class="Button" id="AButton" onclick="add()"> Add +</button>
+        <input type="text" style="display: none;" placeholder="First Value"  id="FvalueA1">
+        <input type="text" style="display: none;"  placeholder="Second Value"  id="SvalueA2">
+        <button style="display: none;" id="Abutton" onclick="addVal()"> Check Add Answer</button>
+        <div id="result" style="margin-top:10px; font-weight:bold;"></div>
+
+    </section>
+
+    <section id="Sminus">
+    <button class="Button" id="M1Button" onclick="minus()"> Minus -</button>
+     <input style="display: none;"  type="text" placeholder="First Value"  id="FvalueB1">
+        <input style="display: none;"  type="text" placeholder="Second Value"  id="SvalueB2">
+        <button style="display: none;" id="Bbutton" onclick="minusVal()">Check Minus Answer</button>
+        <div id="result" style="margin-top:10px; font-weight:bold;"></div>
+
+    </section>
+
+
+    
+    <section id="Sdivide">
+        <button class="Button" id="DButton" onclick="divide()"> Divide /</button>
+        <input style="display: none;"  type="text" placeholder="First Value"  id="FvalueC1">
+        <input style="display: none;"  type="text" placeholder="Second Value"  id="SvalueC2">
+        <button style="display: none;" id="Cbutton" onclick="divideVal()"> Check Divide Answer</button>
+        <div id="result" style="margin-top:10px; font-weight:bold;"></div>
+
+    </section>
+
+
+    <section id="Smultiply">
+      <button class="Button" id="M2Button" onclick="multiply()"> Multiply *</button>
+     <input style="display: none;"  type="text" placeholder="First Value"  id="FvalueD1">
+        <input style="display: none;"  type="text" placeholder="Second Value"  id="SvalueD2">
+       <button style="display: none;" id="Dbutton"  onclick="multiplyVal()">Check Multiply Answer </button>
+       <div id="result" style="margin-top:10px; font-weight:bold;"></div>
+
+    </section>
+
+
+</body>
+<script src="App.js"></script>
+</html>

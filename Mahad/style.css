@@ -1,0 +1,85 @@
+/* ===== Global Reset ===== */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+    background: #f4f6f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ===== Main Heading ===== */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* ===== Section Cards ===== */
+section {
+    background: #ffffff;
+    width: 320px;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* ===== Input Fields ===== */
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* ===== Main Buttons (Green) ===== */
+.Button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.Button:hover {
+    background: #43a047;
+}
+
+/* ===== Secondary Buttons (Blue) ===== */
+section button:not(.Button) {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+section button:not(.Button):hover {
+    background: #1e88e5;
+}
+
+/* ===== Result Display ===== */
+div[id^="result"] {  /* Targets all result divs with id starting with "result" */
+    color: #333;
+    font-size: 16px;
+    margin-top: 15px;
+    word-wrap: break-word; /* Handle long answers */
+    min-height: 20px;
+    font-weight: bold;
+}
